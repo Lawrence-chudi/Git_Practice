@@ -1,0 +1,11 @@
+Password/
+*.log
+*.tmp
+*.bak
+.DS_Store
+node_modeules/
+dist/
+build/
+coverage/
+.env
+.idea/
